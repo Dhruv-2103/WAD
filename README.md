@@ -19,3 +19,7 @@
 **Practical - 10:** Introduction to Master Page
 
 **Practical - 11:** Use of Master Page and Session
+
+**Practical - 12:** Cookies
+
+**Practical - 17:** Calendar Navigation using Ajax Calendar Extender
